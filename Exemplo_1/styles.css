@@ -1,0 +1,17 @@
+body {
+    background-color: yellow;
+}
+
+.container {
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+}
+
+img {
+    height: 400px;
+    width: 400px;
+}
